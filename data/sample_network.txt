@@ -1,0 +1,18 @@
+# Sample social network: userA userB
+Aman Riya
+Aman Karan
+Aman Neha
+Riya Karan
+Riya Simran
+Karan Rohit
+Neha Rohit
+Neha Pooja
+Simran Rohit
+Simran Vikas
+Rohit Anjali
+Pooja Anjali
+Vikas Meera
+Anjali Meera
+Dev Isha
+Isha Tara
+Lonely
